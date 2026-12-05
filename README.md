@@ -18,22 +18,15 @@ Start the server (it starts in port 2121):
 go run .
 ```
 
+![Server start and someone connects](docs/server.png)
+
 From another terminal:
 
 ```bash
 nc localhost 2121
 ```
 
-
-```
-220 Service ready for new user.
-USER pepe
-331 User name okay, need password.
-PASS 1234
-530 Not logged in.
-QUIT
-221 Service closing control connection.
-```
+![User input data](docs/try.png)
 
 To see stats:
 
@@ -41,6 +34,13 @@ To see stats:
 go run . stats
 ```
 
+![Show stats](docs/stats.png)
+
 ## Warning
 
 This is an educative project, its highly insecure in real situations, don't try to use as a real honeypot.
+
+## Possible next steps
+
+- Limit for the user input
+- Tests
