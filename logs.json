@@ -1,12 +1,4 @@
-{"User":"","Password":"","Addr":"127.0.0.1:33572","ConnectionTime":"2026-12-05T00:05:06.281598888+01:00","CommandUsed":"Connection"}
-{"User":"David","Password":"","Addr":"127.0.0.1:33572","ConnectionTime":"2026-12-05T00:05:11.735751909+01:00","CommandUsed":"USER"}
-{"User":"David","Password":"jkasdkaj","Addr":"127.0.0.1:33572","ConnectionTime":"2026-12-05T00:05:25.200789601+01:00","CommandUsed":"PASS"}
-{"User":"","Password":"","Addr":"127.0.0.1:33572","ConnectionTime":"2026-12-05T00:05:27.24001187+01:00","CommandUsed":"QUIT"}
-{"User":"","Password":"","Addr":"127.0.0.1:44494","ConnectionTime":"2026-12-05T00:08:58.127853988+01:00","CommandUsed":"Connection"}
-{"User":"david","Password":"","Addr":"127.0.0.1:44494","ConnectionTime":"2026-12-05T00:09:03.010030695+01:00","CommandUsed":"USER"}
-{"User":"david","Password":"badbunny","Addr":"127.0.0.1:44494","ConnectionTime":"2026-12-05T00:09:09.102889758+01:00","CommandUsed":"PASS"}
-{"User":"","Password":"","Addr":"127.0.0.1:44494","ConnectionTime":"2026-12-05T00:09:11.536670155+01:00","CommandUsed":"QUIT"}
-{"User":"","Password":"","Addr":"127.0.0.1:54782","ConnectionTime":"2026-12-05T00:21:18.554459493+01:00","CommandUsed":"Connection"}
-{"User":"david","Password":"","Addr":"127.0.0.1:54782","ConnectionTime":"2026-12-05T00:21:27.310159557+01:00","CommandUsed":"USER"}
-{"User":"","Password":"","Addr":"127.0.0.1:40286","ConnectionTime":"2026-12-05T01:03:05.747318855+01:00","CommandUsed":"Connection"}
-{"User":"","Password":"","Addr":"127.0.0.1:53422","ConnectionTime":"2026-12-05T01:54:54.408762473+01:00","CommandUsed":"Connection"}
+{"User":"","Password":"","Addr":"127.0.0.1:39974","ConnectionTime":"2026-12-05T03:23:01.718189028+01:00","CommandUsed":"Connection"}
+{"User":"David","Password":"","Addr":"127.0.0.1:39974","ConnectionTime":"2026-12-05T03:23:07.641925641+01:00","CommandUsed":"USER"}
+{"User":"David","Password":"1234","Addr":"127.0.0.1:39974","ConnectionTime":"2026-12-05T03:23:11.702312925+01:00","CommandUsed":"PASS"}
+{"User":"","Password":"","Addr":"127.0.0.1:39974","ConnectionTime":"2026-12-05T03:23:16.083624332+01:00","CommandUsed":"QUIT"}
