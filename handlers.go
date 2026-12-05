@@ -12,6 +12,7 @@ import (
 	"time"
 )
 
+// Sync for race conditions when 2 write on the same file
 type SafeFile struct {
 	mu   sync.Mutex
 	path string
@@ -19,6 +20,7 @@ type SafeFile struct {
 
 var logFile = &SafeFile{}
 
+// Format to save in log file
 type connectionData struct {
 	User           string
 	Password       string
@@ -68,7 +70,9 @@ func handlePassword(connection net.Conn, password string, userData *connectionDa
 }
 
 func saveLog(userData connectionData) {
+	// The lock to see the logFile path
 	logFile.mu.Lock()
+	// Unlock for the next file, before the file.Close() because defer is a stack
 	defer logFile.mu.Unlock()
 	file, err := os.OpenFile(logFile.path, os.O_APPEND|os.O_CREATE|os.O_WRONLY, 0600)
 	if err != nil {
@@ -96,6 +100,7 @@ func handleConnection(connection net.Conn) {
 	// Ask for a user
 	fmt.Fprintf(connection, "220 Service ready for new user.\r\n")
 
+	// Condition for the user to use command QUIT
 	quit := false
 
 	for !quit {
@@ -104,6 +109,7 @@ func handleConnection(connection net.Conn) {
 			break
 		}
 
+		// Split the input, Fields to take off the spaces and \n
 		lineSplit := strings.Fields(line)
 
 		if len(lineSplit) == 0 {

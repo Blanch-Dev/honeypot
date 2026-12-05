@@ -11,10 +11,12 @@ func main() {
 	logFile.path = "logs.json"
 
 	if len(os.Args) > 1 {
+		// When we have as args stats
 		if os.Args[1] == "stats" {
 			showStats(logFile.path)
 		}
 	} else {
+		// The real main program
 		listening, err := net.Listen("tcp", ":2121")
 
 		if err != nil {
@@ -22,7 +24,6 @@ func main() {
 		} else {
 			// Main loop
 			for {
-
 				connection, err := listening.Accept()
 
 				if err != nil {
